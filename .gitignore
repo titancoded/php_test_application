@@ -1,0 +1,2 @@
+# ignore local configuration files containing sensitive credentials.
+src/config.php
